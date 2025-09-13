@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Wellness Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Student Wellness & Mental Health Monitor</h1>
+        <nav>
+            <a href="index.html">Check-In</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+    <main>
+        <section id="checkin">
+            <h2>Daily Mood Check-In</h2>
+            <form id="moodForm">
+                <label for="reflection">How are you feeling today? Share your thoughts:</label>
+                <textarea id="reflection" name="reflection" rows="4" placeholder="Describe your mood, stress levels, or any concerns..."></textarea>
+                <button type="submit">Submit Check-In</button>
+            </form>
+            <div id="results" style="display: none;">
+                <h3>Sentiment Analysis</h3>
+                <p id="sentimentScore"></p>
+                <h3>Personalized Recommendations</h3>
+                <ul id="recommendations"></ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

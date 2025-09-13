@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Wellness Dashboard</h1>
+        <nav>
+            <a href="index.html">Check-In</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h2>Your Wellness Trends</h2>
+            <canvas id="moodChart"></canvas>
+            <p id="noData" style="display: none;">No data available yet. Complete a check-in to see trends.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
